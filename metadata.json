@@ -1,0 +1,8 @@
+{
+  "name": "Nova - AI Voice Assistant",
+  "description": "A futuristic, caring AI voice assistant inspired by Jarvis and Nova, featuring real-time low-latency voice and vision interaction.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
